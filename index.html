@@ -50,6 +50,7 @@
   nav { display: flex; align-items: center; gap: 20px; font-size: 14px; }
   nav a { text-decoration: none; color: var(--ink-soft); white-space: nowrap; }
   nav a:hover { color: var(--brown-deep); }
+  nav a.nav-blog { color: var(--brown-deep); font-weight: 700; }
 
   .btn { display: inline-block; text-decoration: none; text-align: center; background: var(--brown); color: #fff !important; padding: 13px 26px; border-radius: 999px; font-weight: 500; font-size: 15px; transition: background .2s, transform .2s; }
   .btn:hover { background: var(--brown-deep); transform: translateY(-1px); }
@@ -155,7 +156,8 @@
   footer { background: var(--brown-deep); color: #eadccb; text-align: center; padding: 30px 20px; font-size: 13px; }
 
   @media (max-width: 860px) {
-    nav a:not(.btn) { display: none; }
+    nav a:not(.btn):not(.nav-blog) { display: none; }
+    nav { gap: 14px; }
     .logo small { display: none; }
     .hero { padding: 22px 0 52px; }
     .hero-in, .profile, .info, .courses { grid-template-columns: 1fr; gap: 26px; }
@@ -187,6 +189,7 @@
       <a href="#aroma">全身アロマ</a>
       <a href="#profile">プロフィール</a>
       <a href="#info">サロン情報</a>
+      <a href="https://beauty.hotpepper.jp/kr/slnH000697850/blog/" class="nav-blog" target="_blank" rel="noopener">ブログ</a>
       <a href="https://beauty.hotpepper.jp/kr/slnH000697850/staff/W001462867/" class="btn small" target="_blank" rel="noopener">ご予約</a>
     </nav>
   </div>
