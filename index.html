@@ -20,7 +20,7 @@
 <meta property="og:image" content="https://kinbokanpa.github.io/oli-preview/images/hero.jpg">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"oli by anone","alternateName":"オリ バイ アノネ","description":"那覇市長田の女性専用サロン。現役助産師によるマタニティマッサージ、産後マッサージ、卒乳後のバストラインケア、全身アロマ。","url":"https://kinbokanpa.github.io/oli-preview/","image":"https://kinbokanpa.github.io/oli-preview/images/hero.jpg","address":{"@type":"PostalAddress","streetAddress":"長田1-17-5 1F-3","addressLocality":"那覇市","addressRegion":"沖縄県","addressCountry":"JP"},"priceRange":"¥7,000〜¥12,000","sameAs":["https://www.instagram.com/oli_anone/","https://beauty.hotpepper.jp/kr/slnH000697850/"],"employee":{"@type":"Person","name":"秋山麻梨江","jobTitle":"助産師","description":"沖縄県那覇市長田でマタニティマッサージと産後マッサージを行う、産院で働く現役の助産師。"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師によるマタニティマッサージ 60分"},"price":"8000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師によるマタニティマッサージ 80分"},"price":"9500","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師による産後マッサージ 60分"},"price":"8000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師による産後マッサージ 90分"},"price":"9500","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"【卒乳後】産後マッサージ120分〈バストラインケア付き〉"},"price":"12000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"全身アロママッサージ 60分"},"price":"8000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"全身アロママッサージ 90分"},"price":"9500","priceCurrency":"JPY"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"oli by anone","alternateName":"オリ バイ アノネ","description":"那覇市長田の女性専用サロン。現役助産師によるマタニティマッサージ、産後マッサージ、卒乳後のバストラインケア、全身アロマ。","url":"https://kinbokanpa.github.io/oli-preview/","image":"https://kinbokanpa.github.io/oli-preview/images/hero.jpg","address":{"@type":"PostalAddress","streetAddress":"長田1-17-5 1F-3","addressLocality":"那覇市","addressRegion":"沖縄県","addressCountry":"JP"},"priceRange":"¥7,000〜¥12,000","sameAs":["https://www.instagram.com/oli_anone/","https://beauty.hotpepper.jp/kr/slnH000697850/"],"employee":{"@type":"Person","name":"秋山麻梨江","jobTitle":"助産師","description":"沖縄県那覇市長田でマタニティマッサージと産後マッサージを行う、産院で働く現役の助産師・アロマセラピスト・帝王切開アドバイザー。","url":"https://kinbokanpa.github.io/oli-preview/profile.html"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師によるマタニティマッサージ 60分"},"price":"8000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師によるマタニティマッサージ 80分"},"price":"9500","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師による産後マッサージ 60分"},"price":"8000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"助産師による産後マッサージ 90分"},"price":"9500","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"【卒乳後】産後マッサージ120分〈バストラインケア付き〉"},"price":"12000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"全身アロママッサージ 60分"},"price":"8000","priceCurrency":"JPY"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"全身アロママッサージ 90分"},"price":"9500","priceCurrency":"JPY"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -182,6 +182,15 @@
     .reserve .btn { width: 100%; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  .book { text-align: center; margin-top: 26px; }
+  .book .btn { min-width: 260px; }
+  .pre-book { margin-top: 44px; }
+  .pre-book .menu-head { margin-bottom: 18px; }
+  .menu-head + .cond { margin-top: 0; }
+  .profile .roles { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 8px; margin-bottom: 16px; }
+  .profile .roles li { font-size: 13px; color: var(--brown-deep); background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 2px 12px; }
+  .more { margin-top: 6px; }
+  @media (max-width: 860px) { .book .btn { width: 100%; min-width: 0; } }
 </style>
 </head>
 <body>
@@ -206,14 +215,16 @@
   <div class="hero">
     <div class="wrap hero-in">
       <div>
-        <h1><span class="key">妊娠初期から臨月まで。</span>出産後も。<br>変わりゆく女性の身体に、<span class="key">現役助産師</span>の手を。</h1>
+        <h1><span class="key">妊娠初期から臨月まで。</span><br>そして、出産後も。<br>変わりゆく女性の身体に、<br><span class="key">現役助産師</span>の手を。</h1>
         <p class="lead">妊娠中の腰や背中のつらさ、脚のむくみ。<br>産後の授乳や抱っこでこわばる首や肩、腕の疲れ。</p>
-        <p class="lead">oli by anoneは、妊娠・出産・産後の女性の身体を見てきた現役助産師が施術を担当する、女性のためのサロンです。妊娠週数や産後の回復の経過、その日の体調をうかがい、抱き枕で身体を支えたり、姿勢や施術する部位を調整したりしながらケアします。</p>
-        <p class="lead">妊娠初期から臨月までのマタニティケア、産後の経過が順調な方への退院直後からの産後ケア、卒乳後のバストラインケアをご用意しています。仕事や家事で疲れがたまった日や、年齢とともに身体の変化を感じる日には、全身アロマもお選びいただけます。</p>
+        <p class="lead">oli by anoneは、沖縄県那覇市長田にある、現役助産師で二児の母でもあるセラピストが施術を担当する、女性のためのプライベートサロンです。</p>
+        <p class="lead">妊娠週数や産後の身体の回復状態、その日の体調を伺いながら、お一人おひとりに合わせた姿勢と施術で丁寧にケアします。</p>
+        <p class="lead">妊娠初期から臨月までのマタニティマッサージをはじめ、産後の経過が順調な方への退院直後からの産後マッサージ、卒乳後のバストラインケアを行っています。</p>
+        <p class="lead">また、仕事や家事による疲れ、年齢とともに感じる身体の変化が気になる女性には、全身アロママッサージもご用意しています。</p>
         <div class="hero-btns">
-          <a href="#maternity" class="btn ghost">マタニティメニューをみる</a>
-          <a href="#postpartum" class="btn ghost">産後メニューをみる</a>
-          <a href="#aroma" class="btn ghost wide">全身アロマメニューをみる</a>
+          <a href="#maternity" class="btn ghost wide">マタニティマッサージのメニューをみる</a>
+          <a href="#postpartum" class="btn ghost wide">産後マッサージのメニューをみる</a>
+          <a href="#aroma" class="btn ghost wide">全身アロママッサージのメニューをみる</a>
           <a href="https://beauty.hotpepper.jp/kr/slnH000697850/staff/W001462867/" class="btn wide" target="_blank" rel="noopener">ご予約はこちら</a>
           <a href="https://www.instagram.com/oli_anone/" class="btn ghost" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.threads.com/@oli_anone" class="btn ghost" target="_blank" rel="noopener">Threads</a>
@@ -226,7 +237,7 @@
   <!-- ===== マタニティ ===== -->
   <section id="maternity" class="alt">
     <div class="wrap">
-      <div class="sec-title"><span>MATERNITY</span><h2>マタニティ</h2></div>
+      <div class="sec-title"><span>MATERNITY</span><h2>マタニティマッサージ</h2></div>
       <img class="sec-img" src="images/maternity.jpg" width="900" height="600" loading="lazy" alt="妊娠中の脚のむくみをやさしくケアする様子">
       <div class="narrow">
         <h3 class="block-title">妊娠中、こんなお悩みはありませんか？</h3>
@@ -238,15 +249,31 @@
           <div class="worry"><h4>寝るときに、楽な姿勢が見つからない</h4><p>何度も寝返りを打っているうちに、朝になっても疲れが残っている。</p></div>
         </div>
         <div class="intro">
-          <p class="catch">からだの変化が続く妊娠中に、ゆっくり休めるひとときを。</p>
-          <p>oli by anoneでは、助産師がその日の体調や気になるところをうかがい、抱き枕でからだを支えながら、横向きでやさしくトリートメントします。背中・腰・脚を中心にケアする60分と、ヘッドケア付きの全身アロマ80分から、今のあなたに合うコースをお選びいただけます。</p>
+          <p class="catch">身体の変化が続く妊娠中に、ゆっくり休めるひとときを。</p>
+          <p>oli by anoneでは、現役の助産師が妊娠週数やその日の体調、気になるところを伺います。</p>
+          <p>お腹の大きさやその日の体調に合わせて、抱き枕で身体を支えながら、楽な姿勢で施術します。</p>
+          <p>施術の途中でも、姿勢や体調に合わせて調整しますので、遠慮なくお声がけください。</p>
         </div>
-
-        <h3 class="menu-head">マタニティメニュー</h3>
-        <p class="menu-sub">妊娠初期から臨月まで</p>
-        <div class="cond">
-          <p>妊娠経過が順調な方を対象としています。安静や活動制限の指示がある方は、ご予約前に、施術を受けてよいか主治医にご確認ください。</p>
+        <h3 class="menu-head">マタニティマッサージのメニュー</h3>
+        <p class="menu-sub">妊娠初期から臨月まで、妊娠経過が順調な方を対象としています。</p>
+      </div>
+      <div class="courses">
+        <div class="course">
+          <h4>助産師によるマタニティマッサージ 60分</h4>
+          <p class="tag">背中・腰・脚を中心に</p>
+          <p>長い施術は少し心配。でも、ゆっくり身体を休めたい日に。背中・腰・脚を中心に、つわりがある時期もその日の体調に合わせてケアします。</p>
+          <div class="price"><span class="first"><small>初回限定</small>7,000<span class="yen">円</span></span><span class="repeat">2回目以降 8,000円</span></div>
         </div>
+        <div class="course">
+          <h4>助産師によるマタニティマッサージ 80分</h4>
+          <p class="tag">ヘッドケア付きの全身アロママッサージ</p>
+          <p>「今日は腰まわりをもう少しじっくり」。そんなご希望を助産師にお聞かせください。気になるところに時間をかけながら、全身アロママッサージとヘッドケアを行います。</p>
+          <div class="price"><span class="first"><small>初回限定</small>8,500<span class="yen">円</span></span><span class="repeat">2回目以降 9,500円</span></div>
+        </div>
+      </div>
+      <div class="narrow pre-book">
+        <h3 class="menu-head">マタニティマッサージをご予約の方へ</h3>
+        <div class="cond"><p>安静や活動制限の指示がある方は、ご予約前に、施術を受けてよいか主治医にご確認ください。</p></div>
         <div class="cond warn">
           <h5>〈体調に変化があるときは〉</h5>
           <p>出血や破水が疑われるとき、胎動が急に減ったとき、痛みを伴う規則的なお腹の張りがあるときは、ご来店を控え、すぐにかかりつけの産院にご連絡ください。</p>
@@ -259,23 +286,7 @@
             <li>ご来店当日は、母子手帳をお持ちください。</li>
           </ul></div>
         </details>
-      </div>
-
-      <div class="courses">
-        <div class="course">
-          <h4>助産師によるマタニティマッサージ 60分</h4>
-          <p class="target">妊娠初期から臨月まで</p>
-          <p class="copy">長い施術は少し心配。でも、ゆっくり体を休めたい日に。</p>
-          <p>背中・腰・脚を中心に、やさしくケアする60分です。つわりで休まりにくい日や、背中の張り、腰や脚の重だるさが気になるときは、施術前にお聞かせください。抱き枕に体をあずけて、ほっとひと息つく時間をお過ごしください。</p>
-          <div class="price"><span class="first"><small>初回限定</small>7,000<span class="yen">円</span></span><span class="repeat">2回目以降 8,000円</span></div>
-        </div>
-        <div class="course">
-          <h4>助産師によるマタニティマッサージ 80分</h4>
-          <p class="target">妊娠初期から臨月まで</p>
-          <p class="copy">ヘッドケア付きの全身アロマ。気になるところには、もう少し時間をかけて。</p>
-          <p>「今日は腰まわりをもう少しじっくり」「頭までゆっくりケアしてほしい」。そんなご希望を助産師にお聞かせください。アロマオイルで全身をゆったりトリートメントしながら、その日気になるところにも時間をかけて丁寧にケアします。妊娠中のご自身の体を、ゆっくりいたわる80分です。</p>
-          <div class="price"><span class="first"><small>初回限定</small>8,500<span class="yen">円</span></span><span class="repeat">2回目以降 9,500円</span></div>
-        </div>
+        <div class="book"><a href="https://beauty.hotpepper.jp/kr/slnH000697850/staff/W001462867/" class="btn" target="_blank" rel="noopener">ご予約はこちら</a></div>
       </div>
     </div>
   </section>
@@ -283,7 +294,7 @@
   <!-- ===== 産後・卒乳後 ===== -->
   <section id="postpartum">
     <div class="wrap">
-      <div class="sec-title"><span>POSTPARTUM</span><h2>産後・卒乳後</h2></div>
+      <div class="sec-title"><span>POSTPARTUM</span><h2>産後マッサージ</h2></div>
       <img class="sec-img" src="images/postpartum.jpg" width="900" height="600" loading="lazy" alt="授乳や抱っこでこわばった肩と背中をほぐす産後マッサージの様子">
       <div class="narrow">
         <h3 class="block-title">産後、こんなお悩みはありませんか？</h3>
@@ -299,51 +310,31 @@
           <p>oli by anoneでは、現役の助産師が、産後の身体の変化や授乳の状況、その日の体調を伺いながら、アロマオイルでトリートメントを行います。</p>
           <p>赤ちゃんのお世話を少しお休みして、今度はママ自身が身体をあずけて、ゆっくりとお過ごしください。</p>
         </div>
-
-        <h3 class="menu-head">産後メニュー</h3>
+        <h3 class="menu-head">産後マッサージのメニュー</h3>
         <p class="menu-sub">産後の経過が順調な方は退院直後から</p>
         <div class="cond">
-          <p>60分・90分コースは、産後の経過が順調な方を対象に、退院直後からご案内しています。現役の助産師が、出産時の経過や産後の身体の回復状態、その日の体調をうかがいながら、施術内容を調整します。</p>
+          <p>60分・90分コースは、産後の経過が順調な方を対象に、退院直後からご案内しています。現役の助産師が、出産時の経過や産後の身体の回復状態、その日の体調を伺いながら、施術内容を調整します。</p>
           <p style="margin-top:10px">産後2年ごろを目安としていますが、2年を過ぎても、抱っこや育児による肩こりや腰のつらさが気になる方は、引き続き産後マッサージをご利用いただけます。</p>
         </div>
         <div class="cond">
-          <h5>〈ご予約前に知っていただきたいこと〉</h5>
-          <ul>
-            <li>悪露が多く、止血剤を服用中の方は、施術をお受けいただけません。</li>
-            <li>安静や活動制限の指示がある方は、ご予約前に、施術を受けてよいか主治医にご確認ください。</li>
-            <li>赤ちゃんを連れてのご来店はご遠慮いただいております。当日は、お母さまお一人でお越しください。</li>
-          </ul>
+          <h5>〈赤ちゃん連れのご来店について〉</h5>
+          <p>赤ちゃんを連れてのご来店はご遠慮いただいております。当日は、お母さまお一人でお越しください。</p>
         </div>
-        <div class="cond warn">
-          <h5>〈体調に変化があるときは〉</h5>
-          <p>悪露が急に増えたり、血のかたまりが出続けたりするとき、傷の腫れや痛みが強くなっているとき、発熱や強い腹痛があるときは、ご来店を控え、まずは産院やかかりつけの産婦人科にご連絡ください。</p>
-        </div>
-        <details class="check">
-          <summary>ご予約前にご確認ください <span class="pm">＋</span></summary>
-          <div class="body"><ul>
-            <li>帝王切開や会陰の傷が気になる方は、事前にお知らせください。</li>
-            <li>アレルギーのある方は、事前にお知らせください。</li>
-          </ul></div>
-        </details>
       </div>
-
-      <div class="courses">
+      <div class="courses" style="margin-top:16px">
         <div class="course">
           <h4>助産師による産後マッサージ 60分</h4>
-          <p class="target">産後の経過が順調な方は退院直後から</p>
           <p class="tag">背中・腰・脚を中心に</p>
           <p>背中・腰と脚全体をアロマオイルでじっくりケアします。長い時間は取れないけれど、抱っこで張った背中や腰、脚のだるさが気になる方に。</p>
           <div class="price"><span class="first"><small>初回限定</small>7,000<span class="yen">円</span></span><span class="repeat">2回目以降 8,000円</span></div>
         </div>
         <div class="course">
           <h4>助産師による産後マッサージ 90分</h4>
-          <p class="target">産後の経過が順調な方は退院直後から</p>
-          <p class="tag">腕・デコルテ・ヘッドケア付きの全身アロマ</p>
+          <p class="tag">腕・デコルテ・ヘッドケア付きの全身アロママッサージ</p>
           <p>60分の内容に、腕・デコルテ・ヘッドケアをプラス。抱っこで疲れた腕までほぐしてほしい方や、目を閉じてゆっくり休みたい方に。</p>
           <div class="price"><span class="first"><small>初回限定</small>8,500<span class="yen">円</span></span><span class="repeat">2回目以降 9,500円</span></div>
         </div>
       </div>
-      <p class="to-aroma">日々の仕事や家事でたまった疲れをいたわりたい方には、全身アロマコースもご用意しています。<br><a href="#aroma">全身アロマメニューをみる →</a></p>
 
       <div class="divider"></div>
 
@@ -355,24 +346,47 @@
           <div class="worry"><h4>デコルテのふっくら感が減り、胸元が寂しく見える</h4><p>首元が開いた服を着ると、鎖骨の下から胸にかけてのラインが気になる。</p></div>
           <div class="worry"><h4>左右でバストの大きさや形が違って見える</h4><p>同じブラを着けても、片方だけフィット感が違う。</p></div>
           <div class="worry"><h4>授乳前に使っていたブラのカップが浮く</h4><p>久しぶりに着けてみると、カップの上にすき間ができる。</p></div>
-          <div class="worry"><h4>卒乳後も授乳ブラやカップ付きキャミソールを着ていて、今の自分に合うブラが分からない</h4><p>着け慣れた授乳ブラやカップ付きキャミソールをつい選んでいる。そろそろブラを買い替えたいけれど、以前と同じサイズでいいのか、どんな形が合うのか迷っている。</p></div>
+          <div class="worry"><h4>卒乳後、今の自分に合うブラが分からない</h4><p>授乳ブラやカップ付きキャミソールを卒業したいけれど、以前と同じサイズでいいのか、どんな形が合うのか迷っている。</p></div>
         </div>
         <div class="intro">
           <p>卒乳を迎え、ふと鏡を見たときの胸元の変化や、久しぶりに着けたブラジャーのフィット感に戸惑うことはありませんか？</p>
-          <p>oli by anoneでは、助産師が卒乳後のバストのお悩みを伺い、全身のアロマトリートメントとバストラインケアを組み合わせたコースをご用意しています。</p>
-        </div>
-        <div class="note-box">
-          <h5>〈下着選びのご案内〉</h5>
-          <p>授乳ブラやカップ付きキャミソールから、そろそろ下着を見直したい方へ。ご希望の方には、今のバストに合うサイズや着け心地を一緒に確認しながら、下着選びをご案内します。</p>
+          <p>oli by anoneでは、助産師が卒乳後のバストのお悩みを伺い、全身アロママッサージとバストラインケアを組み合わせたコースをご用意しています。</p>
         </div>
         <div class="single">
-          <div class="course">
-            <h4>【卒乳後】産後マッサージ120分〈バストラインケア付き〉</h4>
-            <p class="target">卒乳から1か月以上経過した方が対象です。</p>
-            <p>胸元のボリュームや左右差が気になる方に、全身アロマトリートメントとバストラインケアを組み合わせたコースをご用意しています。</p>
-            <div class="price"><span class="first"><small>初回限定</small>10,500<span class="yen">円</span></span><span class="repeat">2回目以降 12,000円</span></div>
-          </div>
+        <div class="course">
+          <h4>〈卒乳後〉助産師による産後マッサージ 120分</h4>
+          <p class="target">卒乳から1か月以上経過された方が対象です。</p>
+          <p class="tag">バストラインケア付きの全身アロママッサージ</p>
+          <p>胸元のボリュームや左右差が気になる方に。全身アロママッサージに、筋膜にアプローチするバストラインケアを組み合わせたコースです。</p>
+          <div class="price"><span class="first"><small>初回限定</small>10,500<span class="yen">円</span></span><span class="repeat">2回目以降 12,000円</span></div>
         </div>
+        </div>
+        <div class="note-box" style="margin-top:24px">
+          <h5>〈下着選びのご案内〉</h5>
+          <p>授乳ブラやカップ付きキャミソールから、そろそろ下着を見直したい方へ。</p>
+          <p style="margin-top:8px">ご希望の方には、今のバストに合うサイズや着け心地を一緒に確認しながら、下着選びをご案内します。</p>
+        </div>
+      </div>
+
+      <div class="narrow pre-book">
+        <h3 class="menu-head">産後マッサージをご予約の方へ</h3>
+        <div class="cond"><ul>
+          <li>悪露が多く、止血剤を服用中の方は、施術をお受けいただけません。</li>
+          <li>安静や活動制限の指示がある方は、ご予約前に、施術を受けてよいか主治医にご確認ください。</li>
+        </ul></div>
+        <div class="cond warn">
+          <h5>〈体調に変化があるときは〉</h5>
+          <p>悪露が急に増えたり、血のかたまりが出続けたりするとき、傷の腫れや痛みが強くなっているとき、発熱や強い腹痛があるときは、ご来店を控え、まずは産院やかかりつけの産婦人科にご連絡ください。</p>
+        </div>
+        <details class="check">
+          <summary>ご予約前にご確認ください <span class="pm">＋</span></summary>
+          <div class="body"><ul>
+            <li>帝王切開や会陰の傷が気になる方は、事前にお知らせください。</li>
+            <li>アレルギーのある方は、事前にお知らせください。</li>
+          </ul></div>
+        </details>
+        <div class="book"><a href="https://beauty.hotpepper.jp/kr/slnH000697850/staff/W001462867/" class="btn" target="_blank" rel="noopener">ご予約はこちら</a></div>
+        <p class="to-aroma">日々の仕事や家事でたまった疲れをいたわりたい方には、全身アロママッサージもご用意しています。<br><a href="#aroma">全身アロママッサージのメニューをみる →</a></p>
       </div>
     </div>
   </section>
@@ -380,7 +394,7 @@
   <!-- ===== 全身アロマ ===== -->
   <section id="aroma" class="alt">
     <div class="wrap">
-      <div class="sec-title"><span>AROMA TREATMENT</span><h2>全身アロマ</h2></div>
+      <div class="sec-title"><span>AROMA TREATMENT</span><h2>全身アロママッサージ</h2></div>
       <img class="sec-img" src="images/aroma.jpg" width="900" height="600" loading="lazy" alt="アロマオイルで背中をトリートメントする全身アロマの様子">
       <div class="narrow">
         <h3 class="block-title">こんなお悩みはありませんか？</h3>
@@ -402,19 +416,17 @@
         <div class="course">
           <h4>全身アロママッサージ 60分</h4>
           <p class="tag">お疲れの箇所を中心に</p>
-          <p>以前はひと晩眠れば取れていた疲れが、翌朝まで残る。肩や背中のこり、腰の重さ、脚のだるさが気になる方に。</p>
-          <p style="margin-top:8px">アロマの香りに包まれながら、お疲れの箇所を中心に全身をケアします。</p>
+          <p>以前はひと晩眠れば取れていた疲れが、翌朝まで残る。肩や背中のこり、腰の重さ、脚のだるさが気になる方に。アロマの香りに包まれながら、お疲れの箇所を中心に全身をケアします。</p>
           <div class="price"><span class="first"><small>初回限定</small>7,000<span class="yen">円</span></span><span class="repeat">2回目以降 8,000円</span></div>
         </div>
         <div class="course">
           <h4>全身アロママッサージ 90分</h4>
           <p class="tag">腕・デコルテ・ヘッドケア付き</p>
-          <p>仕事や家事がひと段落しても、なかなか肩の力が抜けない。背中の張りや脚のだるさも気になる方に。</p>
-          <p style="margin-top:8px">アロマの香りに包まれながら、腕やデコルテ、頭まで全身をじっくりケアします。</p>
+          <p>仕事や家事がひと段落しても、なかなか肩の力が抜けない。背中の張りや脚のだるさも気になる方に。アロマの香りに包まれながら、腕やデコルテ、頭まで全身をじっくりケアします。</p>
           <div class="price"><span class="first"><small>初回限定</small>8,500<span class="yen">円</span></span><span class="repeat">2回目以降 9,500円</span></div>
         </div>
       </div>
-      <p class="fine">※ 当サロンの施術は、治療や医療行為ではありません。</p>
+      <div class="book"><a href="https://beauty.hotpepper.jp/kr/slnH000697850/staff/W001462867/" class="btn" target="_blank" rel="noopener">ご予約はこちら</a></div>
     </div>
   </section>
 
@@ -424,14 +436,11 @@
       <div class="profile">
         <img class="profile-img" src="images/profile.jpg" width="900" height="600" loading="lazy" alt="カウンセリング中の助産師 秋山麻梨江">
         <div>
-          <div class="role">助産師 / セラピスト</div>
           <h3>秋山 麻梨江</h3>
-          <p>はじめまして。</p>
-          <p>沖縄県那覇市長田で、妊娠初期から臨月までのマタニティマッサージと、産後マッサージを行っている oli by anoneの秋山麻梨江です。</p>
-          <p>現在も産院で働く現役の助産師であり、二児の母でもあります。</p>
-          <p class="quote">毎日誰かのために頑張る女性が、自分自身を大切にできる場所をつくりたい。</p>
-          <p>現役の助産師として、妊娠・出産・産後の女性と関わってきました。からだも心も大きく変わる時期に、自分のことをいたわる時間を持てない方がたくさんいると感じ、サロンでの施術を始めました。産院での施術歴は4年です。</p>
-          <p>産前産後の方はもちろん、すべての女性にとって、ほっとできる場所でありたいと思っています。</p>
+          <ul class="roles"><li>現役助産師(もうすぐ10年目)</li><li>アロマセラピスト</li><li>帝王切開アドバイザー</li><li>二児の母</li></ul>
+          <p>沖縄県那覇市長田の oli by anone で、妊娠初期から臨月までのマタニティマッサージと、産後マッサージを担当しています。</p>
+          <p>産院で妊娠中から出産後までママと赤ちゃんに関わり、私自身も二児の母になりました。助産師として、そして母として、妊娠中も出産後も、ママ自身が身体を休める時間を大切にしてほしいと思っています。</p>
+          <div class="more"><a href="profile.html" class="btn ghost">プロフィールをもっと見る</a></div>
         </div>
       </div>
     </div>
